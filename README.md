@@ -45,7 +45,7 @@ We compared five different supervised classification methods:
 4. Neural Network
 5. Logistic Regression
 6. Linear Discriminant Analysis (LDA)
-
+```
 ## Project Structure
 BAKERY-Spectra-Classification/
 ├── hyperparameter_tuning/ # Hyperparameter tuning code and results
